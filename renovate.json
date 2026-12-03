@@ -6,7 +6,9 @@
   "prCreation": "not-pending",
   "internalChecksFilter": "strict",
   "internalChecksAsSuccess": true,
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "pinDigests": true,
   "osvVulnerabilityAlerts": true,
   "timezone": "Europe/Lisbon",
@@ -19,7 +21,7 @@
   "lockFileMaintenance": {
     "enabled": true,
     "schedule": [
-      "every monday"
+      "on monday"
     ]
   },
   "packageRules": [
