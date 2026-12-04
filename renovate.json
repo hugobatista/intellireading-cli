@@ -12,7 +12,6 @@
   "pinDigests": true,
   "osvVulnerabilityAlerts": true,
   "timezone": "Europe/Lisbon",
-  "gitAuthor": "hugobatista <hugobatista@users.noreply.github.com>",
   "labels": [
     "dependencies"
   ],
@@ -43,22 +42,14 @@
     },
     {
       "matchUpdateTypes": [
-        "digest",
-        "pinDigest"
+        "digest"
       ],
       "minimumReleaseAge": "5 days"
     },
     {
-      "matchCategories": [
-        "security"
+      "matchUpdateTypes": [
+        "pinDigest"
       ],
-      "labels": [
-        "dependencies",
-        "security"
-      ],
-      "prPriority": 10,
-      "groupName": "security updates",
-      "dependencyDashboardApproval": false,
       "minimumReleaseAge": null
     },
     {
@@ -95,15 +86,6 @@
         "docker"
       ],
       "matchPackageNames": [
-        "ghcr.io/renovatebot/renovate"
-      ],
-      "minimumReleaseAge": null
-    },
-    {
-      "matchDatasources": [
-        "docker"
-      ],
-      "matchPackageNames": [
         "python"
       ],
       "matchUpdateTypes": [
@@ -111,6 +93,19 @@
         "minor"
       ],
       "enabled": false
+    },
+    {
+      "matchCategories": [
+        "security"
+      ],
+      "labels": [
+        "dependencies",
+        "security"
+      ],
+      "prPriority": 10,
+      "groupName": "security updates",
+      "dependencyDashboardApproval": false,
+      "minimumReleaseAge": null
     }
   ]
 }
