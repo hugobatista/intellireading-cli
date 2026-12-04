@@ -12,6 +12,7 @@ jobs:
   build_and_pub_to_pypi:
     name: build_and_pub_to_pypi
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       id-token: write
       contents: write
