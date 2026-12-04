@@ -2,7 +2,7 @@
   "extends": [
     "config:recommended"
   ],
-  "minimumReleaseAge": "30 days",
+  "minimumReleaseAge": "5 days",
   "prCreation": "not-pending",
   "internalChecksFilter": "strict",
   "internalChecksAsSuccess": true,
@@ -46,7 +46,7 @@
         "digest",
         "pinDigest"
       ],
-      "minimumReleaseAge": "30 days"
+      "minimumReleaseAge": "5 days"
     },
     {
       "matchCategories": [
