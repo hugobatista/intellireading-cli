@@ -48,9 +48,12 @@
     },
     {
       "matchUpdateTypes": [
+        "pin",
         "pinDigest"
       ],
-      "minimumReleaseAge": null
+      "minimumReleaseAge": null,
+      "prCreation": "immediate",
+      "internalChecksFilter": "none"
     },
     {
       "matchDatasources": [
