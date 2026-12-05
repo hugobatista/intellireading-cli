@@ -39,7 +39,7 @@ jobs:
     - name: Get version
       id: get_version
       run: |
-        echo "version=$(uv run --no-sync hatch version)" >> $GITHUB_OUTPUT
+        echo "version=$(uv run --no-sync hatch version)" >> "$GITHUB_OUTPUT"
 
     #validates that the version is a valid semver
     - name: Validate version

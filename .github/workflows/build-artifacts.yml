@@ -37,7 +37,7 @@ jobs:
     - name: Get version
       id: get_version
       run: |
-        echo "version=$(uv run --no-sync hatch version)" >> $GITHUB_OUTPUT
+        echo "version=$(uv run --no-sync hatch version)" >> "$GITHUB_OUTPUT"
 
     - name: Build package
       run: uv build

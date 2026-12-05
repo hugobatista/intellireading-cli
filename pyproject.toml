@@ -100,7 +100,7 @@ validate = ["lint", "format", "test", "typecheck"]
 check = ["lint-check", "format-check", "test", "typecheck"]
 
 [tool.ruff]
-target-version = "py313"
+# target-version is omitted: Ruff infers it from requires-python.
 line-length = 120
 lint.select = [
   "A",
@@ -191,7 +191,7 @@ pythonpath = ["src"]
 testpaths = ["tests"]
 
 [tool.mypy]
-python_version = "3.13"
+# python_version is omitted: mypy uses the interpreter selected by .python-version.
 strict = true
 incremental = false
 check_untyped_defs = true
