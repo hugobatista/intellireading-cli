@@ -4,6 +4,7 @@
   ],
   "minimumReleaseAge": "5 days",
   "prCreation": "not-pending",
+  "rebaseWhen": "conflicted",
   "internalChecksFilter": "strict",
   "internalChecksAsSuccess": true,
   "dependencyDashboard": {
