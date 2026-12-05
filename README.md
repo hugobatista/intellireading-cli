@@ -137,7 +137,7 @@ The `--bold_style` option controls how the bold part of each word is rendered. I
 - `shadow` — uses `<b class="ir-bold">` plus a CSS `text-shadow`, which keeps the original font metrics;
 - `stroke` — uses `<b class="ir-bold">` plus a CSS `-webkit-text-stroke`, which also keeps the original font metrics.
 
-The visual modes (`shadow` and `stroke`) are intended for Kobo kepubs and other WebKit-based readers. They avoid the page count changes that real bold can cause on Kobo, because the text keeps the same width and line breaks. On readers that do not support those CSS properties, the text may render without emphasis; use `tag` for maximum compatibility.
+The visual modes (`shadow` and `stroke`) draw the emphasis with CSS instead of the font's bold face, so the text keeps its original font metrics. They are intended for readers that support `text-shadow` and `-webkit-text-stroke`. On readers that do not support those CSS properties, the text may render without emphasis; use `tag` for maximum compatibility.
 
 The option is available on `metaguide-epub`, `metaguide-xhtml`, and `metaguide-dir`:
 
