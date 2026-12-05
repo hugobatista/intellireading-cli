@@ -33,7 +33,8 @@
       "at any time"
     ],
     "prCreation": "immediate",
-    "automerge": true
+    "automerge": true,
+    "rebaseWhen": "behind-base-branch"
   },
   "packageRules": [
     {
@@ -110,7 +111,8 @@
       "internalChecksFilter": "flexible",
       "prCreation": "immediate",
       "automerge": true,
-      "platformAutomerge": false
+      "platformAutomerge": false,
+      "rebaseWhen": "behind-base-branch"
     },
     {
       "matchManagers": [
@@ -125,7 +127,8 @@
       ],
       "groupName": "GitHub Actions",
       "automerge": true,
-      "platformAutomerge": false
+      "platformAutomerge": false,
+      "rebaseWhen": "behind-base-branch"
     },
     {
       "matchDatasources": [
@@ -137,7 +140,8 @@
       ],
       "groupName": "Docker images",
       "automerge": true,
-      "platformAutomerge": false
+      "platformAutomerge": false,
+      "rebaseWhen": "behind-base-branch"
     },
     {
       "matchUpdateTypes": [
@@ -145,7 +149,8 @@
         "pinDigest"
       ],
       "automerge": true,
-      "platformAutomerge": true
+      "platformAutomerge": true,
+      "rebaseWhen": "behind-base-branch"
     },
     {
       "matchCategories": [
@@ -197,5 +202,5 @@
     }
   ],
   "platformAutomerge": true,
-  "automergeStrategy": "merge-commit"
+  "automergeStrategy": "squash"
 }
