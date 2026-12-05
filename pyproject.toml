@@ -7,7 +7,7 @@ name = "intellireading-cli"
 dynamic = ["version"]
 description = 'Intellireading-cli is a Python library with a set of tools to improve your reading experience'
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.15.2"
 license = "GPL-3.0"
 keywords = ["kepub","epub", "calibre", "ebook","kindle","kobo","speed-reading", "dyslexia", "adhd"]
 authors = [
