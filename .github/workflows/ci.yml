@@ -118,3 +118,17 @@ jobs:
       - name: Run tests (runtime)
         if: env.PYTHON_RUNTIME != env.PYTHON_FLOOR
         run: uv run --no-sync --python "$PYTHON_RUNTIME" pytest
+
+      - name: Build wheel
+        run: |
+          rm -f dist/*.whl
+          uv build --wheel
+
+      - name: Install wheel in a clean venv
+        run: |
+          uv venv --python "$PYTHON_FLOOR" "$RUNNER_TEMP/smoke"
+          uv pip install --python "$RUNNER_TEMP/smoke/bin/python" dist/*.whl
+
+      - name: Smoke test installed package
+        run: |
+          "$RUNNER_TEMP/smoke/bin/intellireading" --version
