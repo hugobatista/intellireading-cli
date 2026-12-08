@@ -80,6 +80,8 @@ Repository = "https://go.hugobatista.com/gh/intellireading-cli.git"
 path = "src/intellireading/client/__about_cli__.py"
 
 [tool.hatch.build.targets.wheel]
+# Keep src/intellireading/__init__.py absent: the intellireading namespace is
+# shared with intellireading-api_server.
 packages = ["src/intellireading"]
 exclude = ["tests"]
 
@@ -195,6 +197,8 @@ testpaths = ["tests"]
 # python_version is omitted: mypy uses the interpreter selected by .python-version.
 strict = true
 incremental = false
+# Resolve the namespace package from mypy_path instead of treating
+# src/intellireading and src as two different module roots.
 explicit_package_bases = true
 check_untyped_defs = true
 mypy_path = ["src"]
