@@ -195,6 +195,7 @@ testpaths = ["tests"]
 # python_version is omitted: mypy uses the interpreter selected by .python-version.
 strict = true
 incremental = false
+explicit_package_bases = true
 check_untyped_defs = true
 mypy_path = ["src"]
 files = ["src/intellireading"]
