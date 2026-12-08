@@ -43,7 +43,7 @@ Intellireading commands can be used to:
 
 ## Installation
 
-Intellireading is a command line tool that can be used in Windows, Linux, and MacOS. It is written in Python and can be used as a module or as a standalone tool, as long as you have Python 3.12+ installed (runtime pinned in `.python-version`) or Docker.
+Intellireading is a command line tool that can be used in Windows, Linux, and MacOS. It is written in Python and can be used as a module or as a standalone tool, as long as you have Python installed (see `pyproject.toml` for the supported floor; runtime pinned in `.python-version`) or Docker.
 
 ### pip
 To install it, you can use pip:
